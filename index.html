@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TinyLink - URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1><span class="brand-main">Tiny</span><span class="p-0" style="color:orange">Link</span></h1>
+                <div class="candidate-id">Candidate ID: <span id="candidateId">Direct1225</span></div>
+            </div>
+        </header>
+        <main>
+            <section class="create-section">
+                <h2>Create a short link</h2>
+                <p class="subtitle">Enter a long URL and optionally a custom code (6–8 characters, letters and digits).</p>
+                <form id="linkForm" class="form-group">
+                    <div class="input-row">
+                        <div class="input-wrapper">
+                            <label for="targetUrl">TARGET URL</label>
+                            <input type="url" id="targetUrl" placeholder="https://example.com/my/very/long/url" required>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="customCode">CUSTOM CODE (OPTIONAL)</label>
+                            <input type="text" id="customCode" placeholder="myDocs1" maxlength="8">
+                        </div>
+                        <button type="submit" class="btn-shorten">Shorten</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="links-section">
+                <div class="links-header">
+                    <h2>Your links</h2>
+                    <input type="text" id="searchInput" placeholder="Search by code or URL..." class="search-box">
+                </div>
+                <table class="links-table">
+                    <thead>
+                        <tr>
+                            <th>CODE</th>
+                            <th>TARGET URL</th>
+                            <th>CLICKS</th>
+                            <th>LAST CLICKED</th>
+                            <th>ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody id="linksBody">
+                        <tr><td colspan="5" class="no-data">No links created yet. Create your first short link above!</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <p>TinyLink take-home · Built with HTML + CSS + JavaScript</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
